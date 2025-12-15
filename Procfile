@@ -1,1 +1,1 @@
-worker: python bot.py
+worker: python lesson11.py
